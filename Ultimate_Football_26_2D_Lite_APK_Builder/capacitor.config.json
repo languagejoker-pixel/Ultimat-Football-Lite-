@@ -1,0 +1,8 @@
+{
+ "appId": "com.example.uf26",
+ "appName": "Ultimate Football 26",
+ "webDir": "www",
+ "android": {
+  "allowMixedContent": false
+ }
+}
